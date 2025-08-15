@@ -1,0 +1,81 @@
+I want to build a full-stack application for connecting customers with skilled workers (labourers, handymen, craftsmen) who can solve problems in their homes or elsewhere.
+
+Project requirements:
+
+Platforms:
+
+Mobile app built with React Native for both iOS and Android.
+
+Web app built with React for browser users.
+
+Backend built with Node.js (Express) and a database (MongoDB or PostgreSQL).
+
+User types:
+
+Customer: Can create a job request describing a problem, choose a category (e.g., plumbing, electrical, painting, etc.), and submit it.
+
+Labourer (worker): Can receive job requests in their selected category and submit price offers.
+
+Admin: Can manage users, job requests, categories, and recharge worker credits.
+
+Workflow:
+
+A customer posts a problem with description, category, and optionally photos.
+
+All labourers in that category are notified and can send their offers (price + message).
+
+The customer sees all offers and accepts one.
+
+Once an offer is accepted, the chosen labourer’s credits are reduced (credits are assigned/recharged by the admin).
+
+Credit system:
+
+Each labourer has a credit balance.
+
+Accepting a job reduces credits by a fixed amount.
+
+When credits are 0, the labourer cannot accept jobs until the admin recharges them.
+
+Dashboards:
+
+Customer dashboard: View posted jobs, offers received, and accepted jobs.
+
+Labourer dashboard: View available jobs, sent offers, accepted offers, and credit balance.
+
+Admin dashboard: Manage categories, users, job requests, and recharge credits.
+
+Core features:
+
+Authentication & Authorization (JWT-based).
+
+Real-time notifications for new job requests and offers (Socket.io).
+
+File uploads for job images.
+
+Responsive design for web.
+
+API documentation (Swagger or similar).
+
+Tech stack:
+
+Frontend (Web): React + Tailwind CSS or Material UI.
+
+Mobile App: React Native + Expo.
+
+Backend: Node.js + Express + MongoDB (or PostgreSQL).
+
+Real-time: Socket.io.
+
+Deliverables:
+
+Fully functional backend with REST APIs.
+
+React Native mobile app.
+
+React web dashboard for all roles.
+
+Clean folder structure and reusable components.
+
+Instructions on running the project locally and deploying it.
+
+Please generate the full codebase structure, starting with backend APIs, authentication, and database models, then implement the frontends for each role. Include comments in the code for clarity.
