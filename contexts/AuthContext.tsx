@@ -38,7 +38,7 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
         setToken(storedToken);
         // Verify token with backend
         const response = await api.get('/auth/me', {
-          headers: { Authorization: `Bearer ${storedToken}` };
+          headers: { Authorization: `Bearer ${storedToken}` }
         });
         setUser(response.data.user);
       }
